@@ -4,8 +4,6 @@ description: "Conas a láimhseálann Potato Game anailísíocht, sábhálacha n�
 layout: ../../layouts/page.astro
 ---
 
-# Polasaí Príobháideachais
-
 Nuashonraithe: 2024-01-01
 
 Tá meas ag Potato Game ar do phríobháideachas. Déanann an polasaí seo cur síos ar a mbailímid, cén fáth, agus conas is féidir leat teagmháil a dhéanamh linn.

@@ -9,9 +9,10 @@ export const siteConfig = {
     github: "mick-schroeder",
   },
   appStoreUrl: "https://apps.apple.com/us/app/potato-game/id6477922776",
-  macAppStoreUrl: "https://apps.apple.com/us/app/potato-game/id6477922776?platform=mac",
+  macAppStoreUrl:
+    "https://apps.apple.com/us/app/potato-game/id6477922776?platform=mac",
   githubUrl: "https://github.com/mick-schroeder/potatogame",
   authorUrl: "https://www.mickschroeder.com",
-} as const;
+} as const
 
-export type SiteConfig = typeof siteConfig;
+export type SiteConfig = typeof siteConfig
