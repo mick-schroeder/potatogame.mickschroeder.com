@@ -30,10 +30,6 @@ pnpm preview
 - Privacy policy: `src/pages/privacy-policy.md` and `src/pages/ga/privacy-policy.md`.
 - Styles: `src/styles/global.css`.
 
-## Optional analytics
-
-Set `GA4_MEASUREMENT_ID` to a GA4 measurement ID, such as `G-XXXXXXXXXX`, as a GitHub Actions variable or in a local `.env` file. This enables Google Analytics through Partytown. When unset, no analytics scripts or Partytown runtime are emitted.
-
 ## Verification
 
 ```sh

@@ -21,7 +21,6 @@
   "packageManager": "pnpm@12.18.0",
   "private": true,
   "dependencies": {
-    "@astrojs/partytown": "^2.1.9",
     "@astrojs/react": "^7.1.9",
     "@astrojs/sitemap": "^3.7.6",
     "@tailwindcss/vite": "^4.3.5",

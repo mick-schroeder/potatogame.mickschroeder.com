@@ -1,6 +1,5 @@
 ---
 import "../styles/global.css"
-import GoogleAnalytics from "../components/GoogleAnalytics.astro"
 import {
   defaultLocale,
   getStrings,
@@ -10,7 +9,6 @@ import {
 import { siteConfig } from "../config/site"
 import { pathWithLocale } from "../lib/paths"
 import { Image } from "astro:assets"
-import { GA4_MEASUREMENT_ID } from "astro:env/server"
 
 type Props = {
   title?: string
@@ -96,7 +94,6 @@ const ldGraph = [
   ...jsonLd,
 ]
 const ld = { "@context": "https://schema.org", "@graph": ldGraph }
-const measurementId = GA4_MEASUREMENT_ID
 const privacyLink = privacyPath ?? `${localizedPath}/privacy-policy/`
 ---
 
@@ -112,7 +109,6 @@ const privacyLink = privacyPath ?? `${localizedPath}/privacy-policy/`
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="generator" content={Astro.generator} />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    {measurementId && <GoogleAnalytics measurementId={measurementId} />}
     <title>{pageTitle}</title>
     {resolvedDescription && (
       <meta name="description" content={resolvedDescription} />
