@@ -13,7 +13,7 @@ type Strings = {
   navHome: string
   navFeatures: string
   navPrivacy: string
-  navAuthor: string
+  sitesLabel: string
   navCta: string
   navDownload: string
   heroBadges: { primary: string; secondary: string }
@@ -47,7 +47,6 @@ type Strings = {
   footerLinks: {
     appStore: string
     github: string
-    author: string
     privacy: string
   }
 }
@@ -62,7 +61,7 @@ const translations: Record<Locale, Strings> = {
     navFeatures: "Features",
     navDownload: "Download",
     navPrivacy: "Privacy",
-    navAuthor: "mickschroeder.com",
+    sitesLabel: "mick schroeder sites",
     navCta: "Get on the App Store",
     heroBadges: {
       primary: "Free game on iOS + Mac",
@@ -156,7 +155,6 @@ const translations: Record<Locale, Strings> = {
     footerLinks: {
       appStore: "App Store",
       github: "GitHub",
-      author: "mickschroeder.com",
       privacy: "Privacy Policy",
     },
   },
@@ -169,7 +167,7 @@ const translations: Record<Locale, Strings> = {
     navFeatures: "Gnéithe",
     navDownload: "Íoslódáil",
     navPrivacy: "Príobháideachas",
-    navAuthor: "Údar",
+    sitesLabel: "Suíomhanna mick schroeder",
     navCta: "Faigh ar an App Store",
     heroBadges: {
       primary: "Puzal imtharraingthe ar iOS",
@@ -264,7 +262,6 @@ const translations: Record<Locale, Strings> = {
     footerLinks: {
       appStore: "App Store",
       github: "GitHub",
-      author: "mickschroeder.com",
       privacy: "Polasaí Príobháideachais",
     },
   },

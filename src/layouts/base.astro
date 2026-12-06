@@ -9,6 +9,8 @@ import {
 import { siteConfig } from "../config/site"
 import { pathWithLocale } from "../lib/paths"
 import { Image } from "astro:assets"
+import { SiteBar } from "../components/site/site-bar"
+import { SiteNetwork } from "../components/site/site-network"
 
 type Props = {
   title?: string
@@ -43,6 +45,11 @@ const {
 } = Astro.props as Props
 
 const siteUrl = siteConfig.siteUrl.replace(/\/$/, "")
+const sites = {
+  current: Astro.site?.origin,
+  home: `${localizedPath}/`,
+  label: t.sitesLabel,
+}
 const pathname = Astro.url.pathname || "/"
 const resolvedCanonicalPath = canonicalPath ?? pathWithLocale(locale, pathname)
 const canonical = `${siteUrl}${resolvedCanonicalPath}`
@@ -169,6 +176,8 @@ const privacyLink = privacyPath ?? `${localizedPath}/privacy-policy/`
       <div class="absolute inset-0 bg-[radial-gradient(circle_at_10%_20%,rgba(255,255,255,0.04),transparent_35%),radial-gradient(circle_at_90%_10%,rgba(255,255,255,0.05),transparent_30%),radial-gradient(circle_at_50%_80%,rgba(0,0,0,0.25),transparent_35%)]" />
     </div>
 
+    <SiteBar {...sites} className="site-links" />
+
     <header class="relative mx-auto flex max-w-6xl flex-col items-start gap-4 px-6 py-8 md:flex-row md:items-center md:justify-between">
       <a
         class="flex items-center gap-3 hover:opacity-90 transition"
@@ -202,14 +211,6 @@ const privacyLink = privacyPath ?? `${localizedPath}/privacy-policy/`
         <a class="hover:text-amber-100" href={privacyLink}>
           {t.navPrivacy}
         </a>
-        <a
-          class="hover:text-amber-100"
-          href={authorUrl}
-          rel="noreferrer"
-          target="_blank"
-        >
-          {t.navAuthor}
-        </a>
         <a href={appStoreUrl} rel="noreferrer" class="btn btn-outline">
           {t.navCta}
         </a>
@@ -239,14 +240,6 @@ const privacyLink = privacyPath ?? `${localizedPath}/privacy-policy/`
         >
           {t.navPrivacy}
         </a>
-        <a
-          class="font-semibold text-amber-100/80 underline-offset-4 hover:underline"
-          href={authorUrl}
-          rel="noreferrer"
-          target="_blank"
-        >
-          {t.navAuthor}
-        </a>
         <a href={appStoreUrl} rel="noreferrer" class="btn btn-outline text-sm">
           {t.navCta}
         </a>
@@ -270,18 +263,13 @@ const privacyLink = privacyPath ?? `${localizedPath}/privacy-policy/`
           <a class="hover:text-amber-50" href={githubUrl} rel="noreferrer">
             {t.footerLinks.github}
           </a>
-          <a
-            class="hover:text-amber-50"
-            href={authorUrl}
-            rel="noreferrer"
-            target="_blank"
-          >
-            {t.footerLinks.author}
-          </a>
           <a class="hover:text-amber-50" href={privacyLink}>
             {t.footerLinks.privacy}
           </a>
         </div>
+      </div>
+      <div class="mx-auto max-w-6xl px-6 pb-6">
+        <SiteNetwork {...sites} className="site-links" />
       </div>
     </footer>
   </body>

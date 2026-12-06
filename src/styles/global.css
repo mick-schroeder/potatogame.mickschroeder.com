@@ -197,6 +197,17 @@
   color: #fff;
 }
 
+/* The links between Mick Schroeder's sites, in this site's amber on brown */
+.site-links {
+  --foreground: var(--color-amber-50);
+  --muted-foreground: color-mix(
+    in oklab,
+    var(--color-amber-100) 70%,
+    transparent
+  );
+  --border: rgba(255, 255, 255, 0.1);
+}
+
 .glass-card {
   background: linear-gradient(
     145deg,
