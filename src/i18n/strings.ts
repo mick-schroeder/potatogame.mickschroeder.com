@@ -33,13 +33,13 @@ const en = {
   ],
   inside: "What’s inside",
   features: [
-    { title: "1,000 free levels", body: "With level packs to buy for more." },
+    { title: "999 free levels", body: "With level packs to buy for more." },
     { title: "99 emojis", body: "Collect them with perfect wins." },
     { title: "Open source", body: "The game’s code is MIT licensed." },
   ],
   gameCode: "Game source code",
   privacy: "Privacy policy",
-  terms: "Terms",
+  terms: "Terms of use",
   siteCode: "Source code",
   code: "Code",
   content: "Content",
@@ -81,7 +81,7 @@ const ga: Strings = {
   inside: "Cad atá istigh",
   features: [
     {
-      title: "1,000 leibhéal saor in aisce",
+      title: "999 leibhéal saor in aisce",
       body: "Agus pacáistí leibhéal le ceannach.",
     },
     { title: "99 emoji", body: "Bailigh iad le buanna foirfe." },

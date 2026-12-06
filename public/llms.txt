@@ -1,0 +1,13 @@
+# Potato Game
+
+> A gravity-based emoji merging puzzle for iPhone, iPad and Mac.
+
+Tilt the device and gravity moves the emojis. When two or more matching emojis touch, tap to merge them into a bigger one, and keep merging until you make a potato. 999 levels are free, with level packs to buy for more.
+
+## Links
+
+- [App Store](https://apps.apple.com/us/app/potato-game/id6477922776): for iPhone and iPad
+- [Mac App Store](https://apps.apple.com/us/app/potato-game/id6477922776?platform=mac): for Mac
+- [Game source code](https://github.com/mick-schroeder/potatogame): MIT licensed
+- [Website source code](https://github.com/mick-schroeder/potatogame.mickschroeder.com)
+- [Privacy policy](https://www.mickschroeder.com/privacy-policy/#potato-game-app)
