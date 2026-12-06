@@ -27,8 +27,10 @@ pnpm preview
 
 - Site identity and App Store links: `src/config/site.ts`.
 - Interface strings (English and Irish): `src/i18n/strings.ts`. English is unprefixed; `/ga/...` serves Irish.
-- Privacy policy: `src/pages/privacy-policy.md` and `src/pages/ga/privacy-policy.md`.
-- Styles: `src/styles/global.css`.
+- Privacy policy and terms: the shared ones on mickschroeder.com. The App Store listing links to `/privacy-policy/`, so `public/_redirects` sends it there.
+- App icon, store badges and screenshots: `src/assets/`.
+- Styles: `src/styles/global.css`, the same as mickschroeder.com.
+- `src/components/site/` holds the top bar and footer shared with the other Mick Schroeder sites; keep the copies in step.
 
 ## Verification
 

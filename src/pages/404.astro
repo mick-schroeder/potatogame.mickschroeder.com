@@ -1,0 +1,16 @@
+---
+import { buttonVariants } from "@/components/ui/button"
+import Layout from "@/layouts/main.astro"
+---
+
+<Layout title="Not found" description="There’s no page here." noindex>
+  <div class="flex max-w-3xl flex-col items-start gap-4 pt-14">
+    <h1 class="font-heading text-[clamp(2.5rem,8vw,4.5rem)] leading-[0.88] font-extrabold tracking-[-0.05em]">
+      Not found
+    </h1>
+    <p class="text-muted-foreground">There’s no page here.</p>
+    <a href="/" data-slot="button" class={buttonVariants({ size: "lg" })}>
+      Go to the home page
+    </a>
+  </div>
+</Layout>

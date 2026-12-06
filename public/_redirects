@@ -1,0 +1,6 @@
+# The App Store listing links to /privacy-policy/: send it to the app's section
+# of the shared policy
+/privacy-policy https://www.mickschroeder.com/privacy-policy/#potato-game-app 301
+/privacy-policy/ https://www.mickschroeder.com/privacy-policy/#potato-game-app 301
+/ga/privacy-policy https://www.mickschroeder.com/ga/privacy-policy/#potato-game-app 301
+/ga/privacy-policy/ https://www.mickschroeder.com/ga/privacy-policy/#potato-game-app 301
