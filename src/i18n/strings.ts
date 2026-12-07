@@ -32,11 +32,32 @@ const en = {
       body: "Keep merging until you make a potato. Leave no emoji behind for a perfect win.",
     },
   ],
-  inside: "What’s inside",
+  about: "About",
   features: [
     { title: "999 free levels", body: "With level packs to buy for more." },
     { title: "99 emojis", body: "Collect them with perfect wins." },
     { title: "Open source", body: "The game’s code is MIT licensed." },
+  ],
+  help: "Help",
+  helpDescription: "Help with Potato Game, and how to contact us.",
+  helpIntro: "Find an answer below, or email us.",
+  answers: [
+    {
+      title: "My level packs are missing",
+      body: "Open the Level Pack Store in the game and choose Restore Purchases, signed in with the Apple Account that bought them.",
+    },
+    {
+      title: "How do I tilt on a Mac?",
+      body: "Hold an arrow key, or W, A, S or D.",
+    },
+    {
+      title: "Does my progress sync?",
+      body: "If you use iCloud, some of it does, such as your emoji collection and potato count. The rest stays on your device.",
+    },
+    {
+      title: "Can I get a refund?",
+      body: "Apple handles purchases and refunds. Ask at reportaproblem.apple.com.",
+    },
   ],
   gameCode: "Game source code",
   privacy: "Privacy policy",
@@ -45,6 +66,7 @@ const en = {
   code: "Code",
   content: "Content",
   network: "Mick Schroeder's sites",
+  navigation: "Main navigation",
   language: "Choose language",
   skip: "Skip to content",
 }
@@ -80,7 +102,7 @@ const ga: Strings = {
       body: "Lean ort ag cumasc go dtí go ndéanann tú práta. Ná fág emoji ar bith i do dhiaidh chun bua foirfe a fháil.",
     },
   ],
-  inside: "Cad atá istigh",
+  about: "Eolas",
   features: [
     {
       title: "999 leibhéal saor in aisce",
@@ -92,6 +114,28 @@ const ga: Strings = {
       body: "Tá cód an chluiche faoi cheadúnas MIT.",
     },
   ],
+  help: "Cabhair",
+  helpDescription:
+    "Cabhair le Potato Game, agus conas teagmháil a dhéanamh linn.",
+  helpIntro: "Faigh freagra thíos, nó seol ríomhphost chugainn.",
+  answers: [
+    {
+      title: "Tá mo phacáistí leibhéal ar iarraidh",
+      body: "Oscail an Level Pack Store sa chluiche agus roghnaigh Restore Purchases, agus tú sínithe isteach leis an gcuntas Apple a cheannaigh iad.",
+    },
+    {
+      title: "Conas a chlaonaim ar Mac?",
+      body: "Coinnigh saigheadeochair síos, nó W, A, S nó D.",
+    },
+    {
+      title: "An sioncrónaítear mo dhul chun cinn?",
+      body: "Má úsáideann tú iCloud, sioncrónaítear cuid de, mar shampla do bhailiúchán emoji agus líon do phrátaí. Fanann an chuid eile ar do ghléas.",
+    },
+    {
+      title: "An féidir liom aisíocaíocht a fháil?",
+      body: "Is é Apple a láimhseálann ceannacháin agus aisíocaíochtaí. Iarr ceann ag reportaproblem.apple.com.",
+    },
+  ],
   gameCode: "Cód foinse an chluiche",
   privacy: "Polasaí Príobháideachais",
   terms: "Téarmaí Úsáide",
@@ -99,6 +143,7 @@ const ga: Strings = {
   code: "Cód",
   content: "Ábhar",
   network: "Suíomhanna mick schroeder",
+  navigation: "Príomh-nascleanúint",
   language: "Roghnaigh teanga",
   skip: "Scipeáil go dtí an príomhábhar",
 }

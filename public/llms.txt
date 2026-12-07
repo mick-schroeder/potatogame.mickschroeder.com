@@ -10,4 +10,5 @@ Tilt the device and gravity moves the emojis. When two or more matching emojis t
 - [Mac App Store](https://apps.apple.com/us/app/potato-game/id6477922776?platform=mac): for Mac
 - [Game source code](https://github.com/mick-schroeder/potatogame): MIT licensed
 - [Website source code](https://github.com/mick-schroeder/potatogame.mickschroeder.com)
+- [Help](https://potatogame.mickschroeder.com/help/): common questions and contact
 - [Privacy policy](https://www.mickschroeder.com/privacy-policy/#potato-game-app)
