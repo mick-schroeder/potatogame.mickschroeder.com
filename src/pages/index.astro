@@ -3,12 +3,15 @@ import { Picture } from "astro:assets"
 import { cn } from "cn"
 import { ArrowUpRight } from "lucide-react"
 import appStore from "@/assets/app-store.svg"
+import coolPotato from "@/assets/cool-potato.svg"
 import icon from "@/assets/icon.png"
 import macAppStore from "@/assets/mac-app-store.svg"
 import screenshot1 from "@/assets/screenshot-1.png"
 import screenshot2 from "@/assets/screenshot-2.png"
 import screenshot3 from "@/assets/screenshot-3.png"
 import screenshot4 from "@/assets/screenshot-4.png"
+import { OWNER } from "@/components/site/network"
+import { SiteTitle } from "@/components/site/site-title"
 import { buttonVariants } from "@/components/ui/button"
 import { siteConfig } from "@/config/site"
 import { getStrings } from "@/i18n/strings"
@@ -20,40 +23,57 @@ const stores = [
   { href: siteConfig.macAppStoreUrl, badge: macAppStore, alt: t.macAppStore },
 ]
 const screenshots = [screenshot1, screenshot2, screenshot3, screenshot4]
+const owner = {
+  "@type": "Organization",
+  "@id": `${OWNER.url}#organization`,
+  name: OWNER.name,
+  url: OWNER.url,
+}
 const jsonLd = {
-  "@type": "SoftwareApplication",
-  name: siteConfig.title,
-  description: t.description,
-  url: Astro.site,
-  applicationCategory: "GameApplication",
-  operatingSystem: "iOS, iPadOS, macOS",
-  author: { "@id": "https://www.mickschroeder.com/#organization" },
-  sameAs: [siteConfig.appStoreUrl, siteConfig.gameCodeUrl],
-  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+  "@graph": [
+    // The site's name in search results
+    {
+      "@type": "WebSite",
+      name: siteConfig.title,
+      url: Astro.site,
+      publisher: owner,
+    },
+    {
+      "@type": "SoftwareApplication",
+      name: siteConfig.title,
+      description: t.description,
+      url: Astro.site,
+      applicationCategory: "GameApplication",
+      operatingSystem: "iOS, iPadOS, macOS",
+      author: owner,
+      sameAs: [siteConfig.appStoreUrl, siteConfig.gameCodeUrl],
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+    },
+  ],
 }
 const heading =
   "font-heading text-5xl font-extrabold tracking-[-0.05em] sm:text-6xl"
 ---
 
 <Layout jsonLd={jsonLd}>
-  <section class="pt-8 pb-6 sm:pt-12">
-    <Picture
-      src={icon}
-      alt=""
-      width={128}
-      densities={[1, 2]}
-      formats={["avif"]}
-      fallbackFormat="webp"
-      class="mb-6 size-24 sm:size-32"
-      loading="eager"
+  <img src={coolPotato.src} alt="" class="backdrop" />
+  <section class="pb-6">
+    <SiteTitle
+      owner={t.owner}
+      title={siteConfig.title}
+      description={t.description}
     />
-    <h1 class="font-heading text-[clamp(3.25rem,13vw,11rem)] leading-[0.82] font-extrabold tracking-[-0.055em]">
-      {siteConfig.title}
-    </h1>
-    <p class="mt-6 max-w-4xl text-xl font-medium text-balance text-muted-foreground sm:text-2xl">
-      {t.description}
-    </p>
     <div class="mt-8 flex flex-wrap gap-4">
+      <Picture
+        src={icon}
+        alt=""
+        width={48}
+        densities={[1, 2]}
+        formats={["avif"]}
+        fallbackFormat="webp"
+        class="size-12"
+        loading="eager"
+      />
       {stores.map(({ href, badge, alt }) => (
         <a href={href} target="_blank" rel="noopener noreferrer">
           <img

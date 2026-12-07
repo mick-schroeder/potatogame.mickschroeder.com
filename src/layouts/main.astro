@@ -99,7 +99,7 @@ const image = await getImage({ src: icon, width: 512, format: "png" })
 
     <SiteBar current={Astro.site?.origin} home={home} label={t.network} />
 
-    <header class="flex items-center gap-4 px-4 py-3 sm:px-6">
+    <header class="flex min-h-13 items-center gap-4 px-4 py-1.5 sm:px-6">
       {title && (
         <a href={home} class="font-heading text-lg font-bold tracking-tight">
           {siteConfig.title}

@@ -5,6 +5,7 @@ export type Language = (typeof languages)[number]
 export const defaultLanguage: Language = "en"
 
 const en = {
+  owner: "Mick Schroeder’s",
   tagline: "An emoji merging puzzle",
   description: "A gravity-based emoji merging puzzle for iPhone, iPad and Mac.",
   appStore: "Download on the App Store",
@@ -51,6 +52,7 @@ const en = {
 export type Strings = typeof en
 
 const ga: Strings = {
+  owner: "Le Mick Schroeder",
   tagline: "Puzal cumaisc emoji",
   description:
     "Puzal cumaisc emoji bunaithe ar dhomhantarraingt do iPhone, iPad agus Mac.",
